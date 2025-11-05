@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frinnovate | Innovating the Future with Style</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background-color: #021102;
+      color: #eee;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #0b0b0b;
+      border-bottom: 1px solid #222;
+    }
+    header h1 {
+      color: gold;
+      font-weight: 700;
+      font-size: 1.8em;
+    }
+    header p {
+      font-size: 0.75em;
+      color: #d4af37;
+      margin-top: -4px;
+    }
+    nav a {
+      color: #eee;
+      margin-left: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: gold;
+    }
+
+    section {
+      padding: 60px 50px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text h2 {
+      font-size: 3em;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+    .hero-text p {
+      color: #ccc;
+      margin-bottom: 25px;
+      max-width: 600px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn-gold {
+      background: gold;
+      color: #000;
+    }
+    .btn-gold:hover {
+      background: #d4af37;
+    }
+    .btn-outline {
+      border: 1px solid gold;
+      color: gold;
+    }
+    .btn-outline:hover {
+      background: gold;
+      color: #000;
+    }
+
+    .bundles, .services, .portfolio {
+      display: grid;
+      gap: 20px;
+    }
+    .bundle-card, .service-card {
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #222;
+    }
+    .bundle-card h4, .service-card h4 {
+      color: gold;
+      margin-bottom: 10px;
+    }
+    .bundle-card p, .service-card p {
+      color: #ccc;
+      font-size: 0.9em;
+    }
+    .bundle-card button {
+      margin-top: 10px;
+      background: gold;
+      border: none;
+      color: #000;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .bundle-card button:hover {
+      background: #d4af37;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .portfolio-item {
+      background: #111;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #222;
+    }
+    .portfolio-item img {
+      width: 100%;
+      display: block;
+    }
+    .portfolio-item div {
+      padding: 10px;
+      color: #ccc;
+    }
+
+    form {
+      display: grid;
+      gap: 10px;
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #222;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #333;
+      background: #0b0b0b;
+      color: #eee;
+    }
+    form button {
+      background: gold;
+      border: none;
+      padding: 10px;
+      font-weight: 600;
+      color: #000;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 10px;
+      border-top: 1px solid #222;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    @media(max-width:768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .hero {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Airomtech Services</h1>
+      <p>Innovating the future with style</p>
+    </div>
+    <nav>
+      <a href="#bundles">Bundles</a>
+      <a href="#services">Design</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Airomtech Services</h2>
+      <p>Data sales, digital bundles, and premium graphic design — all under one elegant, innovative brand.  
+      Fast purchases via Till <span style="color:gold;font-weight:bold;">4470752</span>.</p>
+      <a href="#bundles" class="btn btn-gold">Buy Bundles</a>
+      <a href="#services" class="btn btn-outline">Design Services</a>
+    </div>
+    <img src="C:\Users\French Ke\Desktop\Adobe tools\7d5139308a83f4a4c557a9211403962c (1).png" alt="Frinnovate visual" style="border-radius:10px; max-width:500px; width:100%;">
+  </section>
+
+  <section id="bundles">
+    <h3 style="color:gold; margin-bottom:20px;">Popular Bundles</h3>
+    <div class="bundles">
+      <div class="bundle-card">
+        <h4>5GB Daily - KSh 300</h4>
+        <p>Valid 24 hours</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="bundle-card">
+        <h4>10GB Weekly - KSh 900</h4>
+        <p>Valid 7 days</p>
+        <button>Buy Now</button>
+      </div>
+      <div class="bundle-card">
+        <h4>25GB Monthly - KSh 2400</h4>
+        <p>Valid 30 days</p>
+        <button>Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h3 style="color:gold; margin-bottom:20px;">Design & Branding Services</h3>
+    <div class="services">
+      <div class="service-card">
+        <h4>Brand & Logo Design</h4>
+        <p>Custom logos, brand guidelines, and identity packs.</p>
+      </div>
+      <div class="service-card">
+        <h4>Social Media Creatives</h4>
+        <p>High-converting posts, stories & ad creatives for your campaigns.</p>
+      </div>
+      <div class="service-card">
+        <h4>Marketing Collaterals</h4>
+        <p>Flyers, posters, business cards and promotional materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h3 style="color:gold; margin-bottom:20px;">Portfolio</h3>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/400/250?random=1" alt="">
+        <div>Bingwa Sokoni Promo</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/400/250?random=2" alt="">
+        <div>Shop Banner Design</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/400/250?random=3" alt="">
+        <div>Subscription Landing</div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://picsum.photos/400/250?random=4" alt="">
+        <div>Event Poster</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3 style="color:gold; margin-bottom:20px;">Contact Us</h3>
+    <p style="color:#ccc; margin-bottom:20px;">Whatsapp or send payment proof after buying bundles.  
+    For design requests, fill this form and we’ll reply within 24 hours.</p>
+
+    <form onsubmit="alert('Message sent!'); return false;">
+      <input type="text" placeholder="Your name" required>
+      <input type="text" placeholder="Email or WhatsApp number" required>
+      <textarea rows="4" placeholder="Describe your request" required></textarea>
+      <button type="submit">Send Request</button>
+    </form>
+  </section>
+
+  <footer>
+    © <script>document.write(new Date().getFullYear());</script> Frinnovate. All rights reserved. | Till No: <span style="color:gold;font-weight:bold;">4470752</span>
+  </footer>
+
+</body>
+</html>
